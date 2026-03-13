@@ -1,0 +1,209 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="extension.css">
+</head>
+<body>
+    <header class="header">
+        <div class="header_left">
+            <div class="icon">🧩</div>
+            <p>Extension</p>
+        </div>
+        <div class="header_right">
+            <div class="icon">⚙</div>
+        </div>
+    </header>
+
+
+    <h1>Extension List</h1>
+
+    <div class="filter-buttons">
+        <button class="filter-button active" data-filter="all">All</button>
+        <button class="filter-button" data-filter="active">Active</button>
+        <button class="filter-button" data-filter="inactive">Inactive</button>
+    </div>
+
+    <div class="cards-grid">
+        <div class="card" data-status="active">
+            <div class="card-header">
+                <div class="icon">🔍</div>
+                <div>
+                    <h3>DevLens</h3>
+                    <p>Quickly inspect page layouts and visualize element boundaries.</p>
+                </div>
+            </div>
+            <div class="card-footer">
+                <button class="remove-btn">Remove</button>
+                <input type="checkbox" class="toggle-switch" checked>
+            </div>
+        </div>
+    
+        <div class="card" data-status="active">
+            <div class="card-header">
+                <div class="icon">🎨</div>
+                <div>
+                    <h3>StyleSpy</h3>
+                    <p>Instantly analyze and copy CSS from any webpage element.</p>
+                </div>
+            </div>
+            <div class="card-footer">
+                <button class="remove-btn">Remove</button>
+                <input type="checkbox" class="toggle-switch" checked>
+            </div>
+        </div>
+        
+
+        <div class="card" data-status="inactive">
+            <div class="card-header">
+                <div class="icon">⚡</div>
+                <div>
+                    <h3>SpeedBoost</h3>
+                    <p>Optimizes browser resources usage to accelerate page loading.</p>
+                </div>
+            </div>
+            <div class="card-footer">
+                <button class="remove-btn">Remove</button>
+                <input type="checkbox" class="toggle-switch">
+            </div>
+        </div>
+   
+
+
+        <div class="card" data-status="active">
+            <div class="card-header">
+                <div class="icon">📋</div>
+                <div>
+                    <h3>JSONWizard</h3>
+                    <p>Formats, validates, and prettifies JSON responses in-browser.</p>
+                </div>
+            </div>
+            <div class="card-footer">
+                <button class="remove-btn">Remove</button>
+                <input type="checkbox" class="toggle-switch" checked>
+            </div>
+        </div>
+   
+
+
+        <div class="card" data-status="active">
+            <div class="card-header">
+                <div class="icon">📂</div>
+                <div>
+                    <h3>TabMaster Pro</h3>
+                    <p>Organizes browser tabs into groups and sessions.</p>
+                </div>
+            </div>
+            <div class="card-footer">
+                <button class="remove-btn">Remove</button>
+                <input type="checkbox" class="toggle-switch" checked>
+            </div>
+        </div>
+    
+
+        <div class="card" data-status="inactive">
+            <div class="card-header">
+                <div class="icon">📱</div>
+                <div>
+                    <h3>ViewportBuddy</h3>
+                    <p>Simulates various screen resolutions directly within the browser.</p>
+                </div>
+            </div>
+            <div class="card-footer">
+                <button class="remove-btn">Remove</button>
+                <input type="checkbox" class="toggle-switch">
+            </div>
+        </div>
+    
+
+        <div class="card" data-status="active">
+            <div class="card-header">
+                <div class="icon">📝</div>
+                <div>
+                    <h3>Markup Notes</h3>
+                    <p>Enables annotation and notes directly onto webpages for collaborative debugging.</p>
+                </div>
+            </div>
+            <div class="card-footer">
+                <button class="remove-btn">Remove</button>
+                <input type="checkbox" class="toggle-switch" checked>
+            </div>
+        </div>
+   
+
+
+        <div class="card" data-status="inactive">
+            <div class="card-header">
+                <div class="icon">📐</div>
+                <div>
+                    <h3>GridGuides</h3>
+                    <p>Overlay customizable grid and alignment guides on any webpages.</p>
+                </div>
+            </div>
+            <div class="card-footer">
+                <button class="remove-btn">Remove</button>
+                <input type="checkbox" class="toggle-switch" checked>
+            </div>
+        </div>
+    
+
+        <div class="card" data-status="active">
+            <div class="card-header">
+                <div class="icon">🎨</div>
+                <div>
+                    <h3>Palette Picker</h3>
+                    <p>Instantly extracts color palettes from any webpage.</p>
+                </div>
+            </div>
+            <div class="card-footer">
+                <button class="remove-btn">Remove</button>
+                <input type="checkbox" class="toggle-switch" checked>
+            </div>
+        </div>
+   
+     <div class="card" data-status="active">
+            <div class="card-header">
+                <div class="icon">🔗</div>
+                <div>
+                    <h3>LinkChecker</h3>
+                    <p>Scans and highlights broken links on any webpage.</p>
+                </div>
+            </div>
+            <div class="card-footer">
+                <button class="remove-btn">Remove</button>
+                <input type="checkbox" class="toggle-switch" checked>
+            </div>
+        </div>
+        <div class="card" data-status="inactive">
+            <div class="card-header">
+                <div class="icon">📸</div>
+                <div>
+                    <h3>DOM Snapshot</h3>
+                    <p>Capture and export DOM structures quickly.</p>
+                </div>
+            </div>
+
+            <div class="card-footer">
+                <button class="remove-btn">Remove</button>
+                <input type="checkbox" class="toggle-switch" checked>
+            </div>
+        </div>
+                <div class="card" data-status="active">
+            <div class="card-header">
+                <div class="icon">🖥️</div>
+                <div>
+                    <h3>ConsolePlus</h3>
+                    <p>Enhances developer console with advanced filtering and logging.</p>
+                </div>
+            </div>
+            <div class="card-footer">
+                <button class="remove-btn">Remove</button>
+                <input type="checkbox" class="toggle-switch" checked>
+            </div>
+    </div>
+
+<script src="extension.js"></script>
+</body>
+</html>
